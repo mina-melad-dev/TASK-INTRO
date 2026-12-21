@@ -1,0 +1,17 @@
+body { text-align: center; }
+.boxes, .photos, .links {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 10px;
+    margin: 10px;
+}
+.box {
+    border: 1px solid black;
+    width: 300px;
+    padding: 10px;
+}
+.box p { white-space: pre-line; }
+.box img { width: 100%; }
+.photos img { width: 300px; }
+nav a { margin: 5px; }
